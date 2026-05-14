@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-data-clean"
+version = "0.1.0"
+description = "General-purpose ML data cleaning CLI tool"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "click>=8.1",
+    "rich>=13.0",
+    "pyarrow>=12.0",
+    "scipy>=1.10",
+]
+
+[tool.setuptools.packages.find]
+include = ["ml_data_clean*"]
+
+[project.scripts]
+ml-data-clean = "ml_data_clean.cli:main"
